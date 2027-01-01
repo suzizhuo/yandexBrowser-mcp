@@ -1,0 +1,7 @@
+node_modules/
+output/
+traces/
+*.log
+*.tgz
+.DS_Store
+._*

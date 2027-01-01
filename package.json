@@ -1,0 +1,48 @@
+{
+  "name": "yandex-browser-mcp",
+  "version": "1.0.0",
+  "description": "High-performance MCP server for automating Yandex Browser via raw Chrome DevTools Protocol (no Playwright dependency)",
+  "type": "module",
+  "license": "MIT",
+  "author": "suzizhuo",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/suzizhuo/yandexBrowser-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/suzizhuo/yandexBrowser-mcp/issues"
+  },
+  "homepage": "https://github.com/suzizhuo/yandexBrowser-mcp#readme",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "yandex",
+    "yandex-browser",
+    "browser-automation",
+    "cdp",
+    "devtools-protocol"
+  ],
+  "bin": {
+    "yandex-browser-mcp": "./src/index.js"
+  },
+  "main": "./src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node test/unit.mjs && node test/smoke.mjs && node test/modes.mjs",
+    "test:unit": "node test/unit.mjs",
+    "test:smoke": "node test/smoke.mjs",
+    "test:modes": "node test/modes.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "files": [
+    "src",
+    "scripts",
+    "README.md"
+  ]
+}
